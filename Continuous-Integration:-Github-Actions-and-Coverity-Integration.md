@@ -7,7 +7,7 @@
 * Allow permission requests.
 * Add a new project.
 ![image](https://user-images.githubusercontent.com/10004438/80147341-0a37db00-85bc-11ea-81ba-59b37be38079.png)
-* Click register my Github project
+* Click (register my Github project)
 ![image](https://user-images.githubusercontent.com/10004438/80147445-2f2c4e00-85bc-11ea-9319-c712c80968d8.png)
 * Select your repository (Example: EmbeddedIotAcademy/EmbeddedTemplate)
 * Fill the form correctly and Submit it!.
